@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="MoraesLab: From physics to code. Eduardo Moraes">
+  <defs>
+    <clipPath id="card"><rect width="1280" height="320" rx="20"/></clipPath>
+    <path id="spark" d="M0,-18 Q2,-2 18,0 Q2,2 0,18 Q-2,2 -18,0 Q-2,-2 0,-18 Z"/>
+    <path id="flask" d="M170,160 V245 L105,370 Q93,395 122,395 H278 Q307,395 295,370 L230,245 V160"/>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1280" height="320" fill="#eef3f1"/>
+
+    <!-- Faint stars in the background -->
+    <g fill="#0b2027" opacity=".18">
+      <circle cx="660" cy="62" r="2.5"/>
+      <circle cx="760" cy="250" r="2"/>
+      <circle cx="905" cy="92" r="2.5"/>
+      <circle cx="610" cy="282" r="2"/>
+      <circle cx="1225" cy="60" r="2"/>
+      <use href="#spark" xlink:href="#spark" transform="translate(830 150) scale(.55)"/>
+      <use href="#spark" xlink:href="#spark" transform="translate(700 190) scale(.35)"/>
+      <use href="#spark" xlink:href="#spark" transform="translate(1240 250) scale(.45)"/>
+    </g>
+    <use href="#spark" xlink:href="#spark" fill="#d1356b" transform="translate(915 220) scale(.5)"/>
+
+    <!-- Text -->
+    <text x="72" y="74" fill="#0b2027" font-family="Inter, 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="3.5">PHYSICS · SOFTWARE · EXPERIMENTS</text>
+    <text x="68" y="156" fill="#0b2027" font-family="Fraunces, Georgia, 'Times New Roman', serif" font-size="76" font-weight="700">From physics</text>
+    <text x="68" y="238" fill="#0b2027" font-family="Fraunces, Georgia, 'Times New Roman', serif" font-size="76" font-weight="700">to <tspan fill="#d1356b" font-style="italic">code.</tspan></text>
+    <!-- Hand-drawn underline (same shape as the site's .highlight) -->
+    <svg x="166" y="246" width="200" height="22" viewBox="0 0 200 24" preserveAspectRatio="none" overflow="visible">
+      <path d="M4 17 C 50 7, 130 3, 196 9 M 40 21 C 90 15, 140 14, 176 16" fill="none" stroke="#d1356b" stroke-width="5" stroke-linecap="round"/>
+    </svg>
+    <text x="72" y="292" fill="#0b2027" opacity=".8" font-family="Inter, 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="20">Eduardo Moraes  ·  a personal lab for learning, building and experimenting</text>
+
+    <!-- MoraesLab logo, sitting on the bottom edge -->
+    <g transform="translate(1000 40) scale(.56)">
+      <path fill="#0b2027" d="M0,500 V200 A200,200 0 0 1 400,200 V500 Z"/>
+      <g fill="#eef3f1">
+        <circle cx="120" cy="95" r="2.5"/><circle cx="270" cy="70" r="2"/><circle cx="340" cy="210" r="3"/>
+        <circle cx="60" cy="250" r="2"/><circle cx="355" cy="420" r="2.5"/><circle cx="45" cy="440" r="3"/>
+        <circle cx="150" cy="460" r="2"/><circle cx="300" cy="465" r="2"/><circle cx="245" cy="120" r="2"/>
+        <circle cx="95" cy="330" r="2"/>
+        <use href="#spark" xlink:href="#spark" transform="translate(84 150) scale(.8)"/>
+        <use href="#spark" xlink:href="#spark" transform="translate(352 245) scale(.5)"/>
+        <use href="#spark" xlink:href="#spark" transform="translate(95 440) scale(.45)"/>
+        <use href="#spark" xlink:href="#spark" transform="translate(150 60) scale(.4)"/>
+        <use href="#spark" xlink:href="#spark" transform="translate(345 430) scale(.6)"/>
+        <use href="#spark" xlink:href="#spark" transform="translate(310 110)"/>
+      </g>
+      <ellipse cx="200" cy="330" rx="160" ry="38" transform="rotate(-14 200 330)" fill="none" stroke="#d1356b" stroke-width="8" opacity=".55"/>
+      <use href="#flask" xlink:href="#flask" fill="#0b2027" stroke="#eef3f1" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M150,160 H250" stroke="#eef3f1" stroke-width="14" stroke-linecap="round"/>
+      <g fill="#eef3f1">
+        <use href="#spark" xlink:href="#spark" transform="translate(200 335) scale(.55)"/>
+        <use href="#spark" xlink:href="#spark" transform="translate(165 365) scale(.3)"/>
+        <circle cx="238" cy="365" r="3"/><circle cx="200" cy="280" r="2.5"/>
+      </g>
+      <path d="M40,330 A160,38 0 0 0 360,330" transform="rotate(-14 200 330)" fill="none" stroke="#d1356b" stroke-width="8"/>
+      <path d="M200,140 C176,120 224,102 200,82 C182,66 212,52 198,36" fill="none" stroke="#eef3f1" stroke-width="9" stroke-linecap="round" opacity=".8"/>
+    </g>
+  </g>
+  
+</svg>
